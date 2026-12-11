@@ -10,9 +10,13 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Fish Log Book agent operations
 
-Before significant work, read `docs/team/HOUSE-RULES.md`. Before choosing, spawning,
-or delegating to a specialist, read `docs/team/AI-OPERATING-SYSTEM.md` and use the
-matching adapter for the active runtime.
+- **Campaign / Operation:** `ocean-tech-and-academy` / `flying-fish` (`projects.json` in `Etdev2/synergy`, name `Fish Log Book`).
+- **New teammates:** Start with [TOUR.md](TOUR.md).
+- Shared team rules, model routing (`.synergy/routing.md`), house rules (`.synergy/house-rules.md`), language lanes (`.synergy/strict-lanes.md`), the 5 core roles (`.claude/agents/`, `.codex/agents/`), and pinned skills (`.claude/skills/`) are synced from [Synergy](https://github.com/Etdev2/synergy) via `scripts/sync.sh`. Do not hand-edit Synergy-managed copies here.
+- No time cards or worklogs are required. Merge authority stays with `@Etdev2`.
+
+Before significant work, read `.synergy/house-rules.md` and `.synergy/routing.md`. Before choosing, spawning,
+or delegating to a specialist, use the matching adapter for the active runtime.
 
 Use the lowest-capability configured agent that can reliably finish the task. Delegate
 only bounded work that benefits from separate context or safe parallelism; the existence
